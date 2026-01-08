@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "matchId": "SAMPLE_MATCH_1"
+  },
+  "info": {
+    "gameDuration": 1800,
+    "gameMode": "CLASSIC",
+    "queueId": 420,
+    "participants": [
+      {
+        "teamId": 100,
+        "summonerName": "PlayerBlue1",
+        "championName": "Ahri",
+        "kills": 10,
+        "deaths": 2,
+        "assists": 5,
+        "totalDamageDealtToChampions": 25000,
+        "win": true
+      },
+      {
+        "teamId": 100,
+        "summonerName": "PlayerBlue2",
+        "championName": "LeeSin",
+        "kills": 5,
+        "deaths": 3,
+        "assists": 8,
+        "totalDamageDealtToChampions": 18000,
+        "win": true
+      },
+      {
+        "teamId": 200,
+        "summonerName": "PlayerRed1",
+        "championName": "Zed",
+        "kills": 7,
+        "deaths": 6,
+        "assists": 2,
+        "totalDamageDealtToChampions": 22000,
+        "win": false
+      }
+    ],
+    "teams": [
+      {
+        "teamId": 100,
+        "win": true,
+        "objectives": {
+          "baron": { "kills": 1 },
+          "dragon": { "kills": 3 },
+          "tower": { "kills": 8 }
+        }
+      },
+      {
+        "teamId": 200,
+        "win": false,
+        "objectives": {
+          "baron": { "kills": 0 },
+          "dragon": { "kills": 1 },
+          "tower": { "kills": 3 }
+        }
+      }
+    ]
+  }
+}
